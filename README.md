@@ -2,7 +2,8 @@
 
 A Chrome extension that helps your team save and track creator profiles from LinkedIn, Twitter/X, and Instagram. Team lead maintains a centralized Master Sheet, scouts track their own creators in personal sheets.
 
----
+#Doc
+https://atlantic-wrist-6f5.notion.site/Creator-Scout-Extension-358cfe9980754fd499e87f5cdb7f988f
 
 ## Architecture Overview
 
